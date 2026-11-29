@@ -4,7 +4,7 @@
   "serviceAreaId": 125621,
   "source": "https://dining.utk.edu/vendor/rocky-top-dining-hall/",
   "date": "2026-11-29",
-  "scrapedAt": "2026-11-29T10:24:55.252Z",
+  "scrapedAt": "2026-11-29T20:32:07.455Z",
   "itemCount": 277,
   "items": [
     {
@@ -9508,44 +9508,6 @@
       "ingredients": "Water, Red Lentil Pasta (RED LENTIL FLOUR.)"
     },
     {
-      "id": "82928",
-      "name": "Asparagus Mushroom Risotto",
-      "station": "Vegan",
-      "period": "Lunch",
-      "description": "Creamy Arborio rice with asparagus, and mushrooms ",
-      "serving": "1 cup",
-      "nutrition": {
-        "calories": 410,
-        "total_fat": 10.5,
-        "saturated_fat": 1,
-        "trans_fat": 0,
-        "cholesterol": 0,
-        "sodium": 502,
-        "carbohydrate": 72,
-        "fiber": 5,
-        "total_sugars": 3,
-        "protein": 8.6,
-        "calcium": 28.8,
-        "iron": 0.6,
-        "potassium": 280
-      },
-      "vegan": true,
-      "vegetarian": true,
-      "contains": {
-        "soy": false,
-        "eggs": false,
-        "fish": false,
-        "milk": false,
-        "wheat": false,
-        "gluten": false,
-        "peanut": false,
-        "sesame": false,
-        "shellfish": false,
-        "tree_nuts": false
-      },
-      "ingredients": "Water, Arborio Rice, Water, Mushrooms, Onion, Red Bell Pepper, Asparagus, Vegetable Base (SAUTEED VEGETABLE PUREE MIX (CARROTS, ONIONS, CELERY), CORN STARCH, MALTODEXTRIN, VEGETABLE OIL (CORN AND/OR CANOLA OIL), HYDROLYZED CORN PROTEIN, YEAST EXTRACT, TOMATO POWDER, WATER, ONION POWDER, 2% OR LESS OF DISODIUM INOSINATE AND DISODIUM GUANYLATE, SALT, GARLIC POWDER, PAPRIKA (COLOR), NATURAL FLAVORS, LACTIC ACID, NATURAL FLAVOR, MODIFIED CORNSTARCH, CITRIC ACID.), Garlic, Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Vegetable Oil Blend (Vegetable Oil (May contain one or more of the following: Soybean, Canola, Corn, Sunflower Oil); Olive Oil; Colorant: Beta-Carotene E160a(i)), Kosher Salt, Parsley, Black Pepper"
-    },
-    {
       "id": "103295",
       "name": "Black Bean Burger",
       "station": "Vegan",
@@ -9582,6 +9544,44 @@
         "tree_nuts": false
       },
       "ingredients": "Black Bean Veggie Burger (WATER, COOKED BLACK BEANS (BLACK BEANS, WATER), COOKED BROWN RICE (WATER, BROWN RICE), SOY PROTEIN CONCENTRATE, ONIONS, WHOLE KERNEL CORN, HYDRATED BULGUR WHEAT (WATER, BULGUR WHEAT), SOY PROTEIN ISOLATE, GREEN CHILES, CANOLA OIL, CONTAINS TWO PERCENT OR LESS OF SALT, SPICES, RED BELL PEPPERS, BLACK BEAN POWDER, METHYLCELLULOSE, YEAST EXTRACT, SUGAR, ONION POWDER, TOMATO POWDER, CARAMEL COLOR, NATURAL FLAVOR, GARLIC POWDER, PAPRIKA (COLOR), TURMERIC (COLOR).)"
+    },
+    {
+      "id": "104963",
+      "name": "Yuca Fries",
+      "station": "Vegan",
+      "period": "Lunch",
+      "description": "Steak cut yuca fries",
+      "serving": "4 each",
+      "nutrition": {
+        "calories": 170,
+        "total_fat": 7,
+        "saturated_fat": 1,
+        "trans_fat": 0,
+        "cholesterol": 0,
+        "sodium": 186,
+        "carbohydrate": 27,
+        "fiber": 3,
+        "total_sugars": 1,
+        "protein": 0.5,
+        "calcium": 15,
+        "iron": 0,
+        "potassium": 300
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "contains": {
+        "soy": false,
+        "eggs": false,
+        "fish": false,
+        "milk": false,
+        "wheat": false,
+        "gluten": false,
+        "peanut": false,
+        "sesame": false,
+        "shellfish": false,
+        "tree_nuts": false
+      },
+      "ingredients": "Yuca Steak Fries"
     },
     {
       "id": "82971",
